@@ -1,0 +1,48 @@
+[
+  {
+    "id": "mem:5279a19e",
+    "kind": "scratchpad",
+    "keywords": [
+      "london",
+      "paris",
+      "berlin",
+      "population",
+      "python",
+      "calculation"
+    ],
+    "descriptor": "Find populations of London, Paris, and Berlin and calculate which two are closest in size using Python",
+    "value": {
+      "raw": "Find the populations of London, Paris, and Berlin. Use Python to calculate which two are closest in size."
+    },
+    "artifact_id": null,
+    "embedding": null,
+    "source": "user_query",
+    "run_id": "s8-7fe3c29f",
+    "goal_id": null,
+    "confidence": 1.0,
+    "created_at": "2026-06-12T18:24:10.829535"
+  },
+  {
+    "id": "mem:66386a78",
+    "kind": "scratchpad",
+    "keywords": [
+      "london",
+      "paris",
+      "berlin",
+      "population",
+      "python",
+      "calculate"
+    ],
+    "descriptor": "Python calculation for population comparison of London, Paris, and Berlin",
+    "value": {
+      "raw": "Find the populations of London, Paris, and Berlin. Use Python to calculate which two are closest in size."
+    },
+    "artifact_id": null,
+    "embedding": null,
+    "source": "user_query",
+    "run_id": "s8-d3470fa1",
+    "goal_id": null,
+    "confidence": 1.0,
+    "created_at": "2026-06-12T18:30:12.882659"
+  }
+]
